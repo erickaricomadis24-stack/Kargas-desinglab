@@ -1,0 +1,247 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+  background-color: #ffffff;
+  color: #212121;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+
+.btn {
+  font-weight: 500;
+  border-radius: 30px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-dark:hover,
+.btn-outline-secondary:hover {
+  transform: scale(1.05);
+}
+
+
+.card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+
+.hero-section {
+  background-image: url("recursos/fondo\ \(1\).png");
+  background-size: cover;
+  background-position: center;
+  min-height: 80vh;
+  position: relative;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+
+footer {
+  font-size: 0.9rem;
+}
+
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+
+
+.cart-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #212121;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  cursor: pointer;
+  z-index: 1000;
+  transition: transform 0.2s ease;
+}
+
+.cart-button:hover {
+  transform: scale(1.1);
+}
+
+.cart-popover {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  background: #fff;
+  color: #212121;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  width: 300px;
+  padding: 15px;
+  z-index: 1000;
+}
+
+.cart-popover.d-none {
+  display: none;
+}
+
+.cart-content .close-btn {
+  float: right;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+
+.paso-card {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.paso-card.zoomed {
+  transform: scale(1.05);
+  z-index: 10;
+  position: relative;
+}
+
+.paso-card .extra-text {
+  margin-top: 15px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #212121;
+  animation: fadeInUp 0.4s ease;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(15px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.paso-card .card-img-top {
+  height: 220px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+
+
+/* Contenedor del preview */
+.mochila-preview {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  isolation: isolate; /* asegura que blend funcione */
+}
+
+/* Imagen base */
+.mochila-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  position: relative;
+  z-index: 4; 
+}
+
+/* Máscara aplicada al grupo de capas */
+.mochila-mask {
+  position: absolute;
+  inset: 0;
+
+  -webkit-mask-image: url("recursos/frontalb3.png"); 
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: contain;
+
+  mask-image: url("recursos/frontalb3.png");
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+
+/* Capas internas */
+.mochila-capa {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+/* Estampado personalizado */
+.estampado-personal {
+  z-index: 3;
+  opacity: 1;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Controles del formulario */
+#personaliza-form {
+  background: #fff;
+  border-radius: 12px;
+}
+
+#personaliza-form .form-label {
+  font-weight: 500;
+}
+
+#personaliza-form .form-range {
+  accent-color: #212121;
+}
+.contacto-section {
+  background-image: url("recursos/fondo\ \(1\).png");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.contacto-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5); 
+  z-index: 0;
+}
+
+.contacto-section .container {
+  position: relative;
+  z-index: 1;
+}
